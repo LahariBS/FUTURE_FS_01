@@ -1,0 +1,108 @@
+body{
+margin:0;
+font-family:Arial;
+color:white;
+
+/* 🌅 Sunrise moving gradient */
+background:linear-gradient(270deg,#000000,#001f3f,#004080,#87ceeb,#ffffff,#87ceeb,#004080,#001f3f,#000000);
+background-size:1200% 1200%;
+animation:sunrise 25s ease infinite;
+}
+
+@keyframes sunrise{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:rgba(0,0,0,0.6);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:120px 20px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+/* CARD */
+.card{
+width:60%;
+margin:40px auto;
+padding:30px;
+background:rgba(0,0,0,0.7);
+border-radius:10px;
+text-align:center;
+}
+
+/* SKILLS */
+.skills-list{
+list-style:none;
+padding:0;
+}
+
+.skills-list li{
+margin:10px 0;
+font-size:18px;
+}
+
+/* PROJECTS */
+.projects-section{
+text-align:center;
+}
+
+.projects{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+margin-top:30px;
+}
+
+.project-box{
+width:250px;
+padding:20px;
+background:rgba(0,0,0,0.7);
+border-radius:10px;
+border:2px solid transparent;
+cursor:pointer;
+transition:0.4s;
+}
+
+.project-box:hover{
+transform:scale(1.05);
+}
+
+.project-box.active{
+border:2px solid silver;
+box-shadow:0 0 15px silver;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+background:rgba(0,0,0,0.7);
+}
